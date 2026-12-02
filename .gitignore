@@ -1,0 +1,10 @@
+# Rust build artifacts
+/target/
+
+# Local environment
+.env
+.env.*
+
+# Editor / IDE
+.idea/
+.vscode/
